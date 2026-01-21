@@ -20,6 +20,8 @@ public class Main {
         li.remove(Integer.valueOf(1));  // this will remove 1
         System.out.println(li);
 
+        System.out.println(li.get(2)); // random access takes O(1) complexity
+
 
         ArrayList<String> list = new ArrayList<>(15); // dynamic array of default initial capacity 10
 
@@ -57,7 +59,7 @@ public class Main {
         System.out.println(list);
 
         // Time complexity
-        // Access by index takes is O(1) complexity
+        // Access by index or random access takes is O(1) complexity
         // Adding an element is O(n)
         // Removing an element is O(n)
         // Iteration takes O(n)
