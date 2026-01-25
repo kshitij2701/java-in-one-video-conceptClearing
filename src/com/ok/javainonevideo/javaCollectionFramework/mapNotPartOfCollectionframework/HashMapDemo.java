@@ -31,7 +31,18 @@ public class HashMapDemo {
             System.out.println(e.getKey() + ":" + e.getValue());
         }
 
+        HashMap<Character, Integer> map = new HashMap<>();
+        map.put('z', 0);
+        map.put('a', 6);
+        map.put('z', 4);
+        System.out.println(map);
+
         // get and put having O(1) time complexity.
+
+        // linkedHashMap mei order maintained hota hai jis order mei put ki hongi ussi order mei hongi
+        // linkedHashMap uses doubly linked list to store those entries to maintain order that's why its little bit slow and memory consuming  in comparsion to HashMap
+        // letsuppose lru ko implement karna ho toh we can use linkedHashMap HashMap<Integer, String> hashMap = new HashMap<>(accessOrder=true);as its have one field accessOrder so jo recently access hua hoga vo last mei pahuch jayega aur least recently used hoga vo top pe hoga
+
 
     }
 }
